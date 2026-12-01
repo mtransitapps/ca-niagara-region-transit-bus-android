@@ -6,10 +6,10 @@
 1462,'1340','Isaac Brock Way + Schmon Pkwy',43.11816,-79.23962,1,1511455
 2670,'10071','Seaway Mall',43.01535,-79.24873,2,1543197
 2715,'9014','Niagara St + Quaker Road',43.02309,-79.24965,2,1543977
-2887,'3634','Morrison-Dorchester Hub',43.10359,-79.11570,1,1545157
+2887,'3634','Morrison - Dorchester Hub',43.10359,-79.11570,1,1545157
 3005,'6303','Kalar Rd + Lundy''s Lane',43.08836,-79.13594,1,1567010
 3011,'6315','Canadian Drive Hub',43.06439,-79.12411,1,1567037
-3169,'6619','Thorold Stone Rd + Montrose Rd',43.11469,-79.12579,1,1568161
+3169,'6619','Thorold Stone Rd + Montrose Rd',43.11467,-79.12586,1,1568161
 3216,'6709','Thorold Stone Rd + Dorchester Rd',43.11509,-79.11275,2,1568964
 3225,'6803','Thorold Stone Rd + Dorchester Rd',43.11493,-79.11248,2,1568994
 3525,'6363','Thorold Stone Rd + Montrose Rd',43.11447,-79.12525,2,1571877
@@ -68,8 +68,8 @@
 4239,'3087','Flag Stop - Elm St + Barrick Rd',42.90996,-79.25499,2,1598820
 4251,'1416','Glendale Av + Griffiths Gt',43.15051,-79.17608,2,1598874
 4252,'1417','Glendale Av + Niagara On The Grn Bl',43.15227,-79.17109,2,1598875
-4258,'6970','Montrose Rd + Reixinger Rd',43.03732,-79.12308,2,1598881
-4259,'6971','Montrose Rd + Reixinger Rd',43.03745,-79.12273,2,1598882
+4258,'6970','Montrose Rd + Reixinger Rd',43.03732,-79.12303,2,1598881
+4259,'6971','Montrose Rd + Reixinger Rd',43.03737,-79.12283,2,1598882
 4264,'7000','Fort Erie Town Hall',42.90215,-78.97301,2,1598908
 4321,'BRU','Brock University',43.11893,-79.24900,1,1599742
 4358,'CTO','Thorold Towpath Terminal',43.12385,-79.20205,1,1599842
